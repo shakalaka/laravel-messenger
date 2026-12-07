@@ -1,0 +1,17 @@
+{
+    "name": "ptuzov/laravel-messenger",
+    "description": "Telegram and MAX Bot API transports for Laravel.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "guzzlehttp/guzzle": "^7.8",
+        "illuminate/http": "^12.0 || ^13.0",
+        "illuminate/support": "^12.0 || ^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ptuzov\\Messenger\\": "src/"
+        }
+    }
+}
